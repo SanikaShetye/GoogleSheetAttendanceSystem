@@ -1,0 +1,2 @@
+SHEET_ID = "1VxBKNE34arFhZhYGNHrul8LnVgqajj_r2_X3VWpPatI"
+SHEET_NAME = "Sheet1"

@@ -1,0 +1,7 @@
+pandas
+numpy
+gspread
+google-auth
+streamlit
+openpyxl
+fpdf
